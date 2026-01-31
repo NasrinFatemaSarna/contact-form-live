@@ -1,0 +1,22 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "firstName": "Alfred",
+      "lastName": "Kuhlman",
+      "email": "alfred@test.com",
+      "phone": "98989898",
+      "address": "Lorem ipsum",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "firstName": "bonny",
+      "lastName": "zaman",
+      "email": "sajjna@gmail.com",
+      "phone": "896785",
+      "address": "uttara",
+      "createdAt": "2026-01-31T07:22:36.205Z",
+      "id": 2
+    }
+  ]
+}
